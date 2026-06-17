@@ -1,0 +1,375 @@
+/* =============================================================================
+   Adobe ColdFusion Summit 2026 — print-friendly, mobile-friendly schedule.
+   ========================================================================== */
+
+:root {
+	--ink: #1a1a1a;
+	--muted: #555;
+	--line: #cfcfcf;
+	--line-strong: #999;
+	--accent: #c8102e; /* Adobe-ish red */
+	--span-bg: #f4f4f4;
+	--page-max: 60rem;
+
+	color: var(--ink);
+	font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	font-size: 16px;
+	line-height: 1.45;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	padding: 1.5rem 1rem 4rem;	
+}
+
+.page-head,
+.schedule,
+.details,
+.sponsors {
+	max-width: var(--page-max);
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.page-head {
+	border-bottom: 3px solid var(--accent);
+	margin-bottom: 1.5rem;
+	padding-bottom: 0.75rem;
+}
+
+.page-head h1 {
+	margin: 0 0 0.25rem;
+	font-size: 1.6rem;
+}
+
+.page-head__venue {
+	margin: 0;
+	color: var(--muted);
+}
+
+.page-head__attribution {
+	margin: 0.75rem 0 0;
+	font-size: 0.8rem;
+	font-style: italic;
+	color: var(--muted);
+	line-height: 1.4;
+}
+
+.page-head__attribution a {
+	color: var(--muted);
+	word-break: break-all;
+}
+
+/* ---------------------------------------------------------------------------
+   Schedule grid
+   ------------------------------------------------------------------------ */
+
+.schedule__day {
+	margin: 2rem 0 1.5rem;
+	font-size: 1.25rem;
+	border-bottom: 1px solid var(--line-strong);
+	padding-bottom: 0.25rem;
+}
+
+.schedule-table {
+	width: 100%;
+	border-collapse: collapse;
+	table-layout: fixed;
+}
+
+.schedule-table th,
+.schedule-table td {
+	border: 1px solid var(--line);
+	padding: 0.7rem 0.9rem;
+	text-align: left;
+	vertical-align: top;
+	word-wrap: break-word;
+	overflow-wrap: break-word;
+}
+
+.schedule-table thead th {
+	background: var(--ink);
+	color: #fff;
+	font-size: 1rem;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+}
+
+.col-time {
+	width: 5.5rem;
+}
+
+.cell-time {
+	width: 5.5rem;
+	white-space: nowrap;
+	font-variant-numeric: tabular-nums;
+	color: var(--muted);
+	font-weight: 600;
+	background: #fafafa;
+}
+
+.cell-session:where(:first-of-type:last-of-type) {
+	background: var(--span-bg);
+}
+
+.session-title {
+	display: block;
+	font-weight: 600;
+	color: var(--accent);
+	text-decoration: none;
+}
+
+.session-title:hover,
+.session-title:focus {
+	text-decoration: underline;
+}
+
+.session-title--plain {
+	color: var(--ink);
+}
+
+.cell-speakers {
+	display: block;
+	margin-top: 0.2rem;
+	font-size: 1rem;
+	color: var(--muted);
+}
+
+.cell-venue {
+	display: block;
+	margin-top: 0.2rem;
+	font-size: 1rem;
+	color: var(--muted);
+}
+
+/* ---------------------------------------------------------------------------
+   Session details
+   ------------------------------------------------------------------------ */
+
+.details__heading,
+.sponsors__heading {
+	margin: 2.5rem 0 1rem;
+	font-size: 1.25rem;
+	border-bottom: 1px solid var(--line-strong);
+	padding-bottom: 0.25rem;
+}
+
+.session-detail {
+	border-top: 1px solid var(--line);
+	padding: 1.5rem 0;
+	scroll-margin-top: 1rem;
+}
+
+.session-detail:first-of-type {
+	border-top: none;
+}
+
+.session-detail__title {
+	margin: 0 0 0.4rem;
+	font-size: 1.1rem;
+}
+
+.session-detail__meta {
+	margin: 0 0 0.75rem;
+	font-size: 1rem;
+	color: var(--muted);
+}
+
+.session-detail__meta span:not(:last-child)::after {
+	content: " · ";
+	color: var(--line-strong);
+}
+
+.speakers {
+	list-style: none;
+	margin: 0 0 0.75rem;
+	padding: 0;
+}
+
+.speaker {
+	margin-bottom: 0.6rem;
+}
+
+.speaker__name {
+	font-weight: 600;
+}
+
+.speaker__role {
+	color: var(--muted);
+}
+
+.speaker__role::before {
+	content: " — ";
+}
+
+.speaker__bio {
+	display: block;
+	margin-top: 1rem;
+	font-size: 1rem;
+}
+
+.session-detail__description p {
+	margin: 0 0 0.6rem;
+}
+
+.session-detail__back {
+	margin: 0.25rem 0 0;
+	font-size: 1rem;
+	font-weight: bold ;
+	text-align: right ;
+}
+
+.session-detail__back a {
+	color: var(--accent);
+	text-decoration: none;
+}
+
+/* ---------------------------------------------------------------------------
+   Sponsors
+   ------------------------------------------------------------------------ */
+
+.sponsor-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.sponsor {
+	border-top: 1px solid var(--line);
+	padding: 1.5rem 0;
+}
+
+.sponsor:first-child {
+	border-top: none;
+}
+
+.sponsor__level {
+	font-size: 1rem;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: var(--muted);
+}
+
+.sponsor__name {
+	font-weight: 600;
+	color: var(--accent);
+	text-decoration: none;
+}
+
+.sponsor__description {
+	display: block;
+	margin-top: 0.2rem;
+	font-size: 1rem;
+	color: var(--muted);
+}
+
+/* ---------------------------------------------------------------------------
+   Mobile: collapse each grid row into a stacked single column.
+   ------------------------------------------------------------------------ */
+
+@media (max-width: 640px) {
+
+	body {
+		padding: 1rem 0.75rem 3rem;
+	}
+
+	.schedule-table,
+	.schedule-table tbody,
+	.schedule-table tr,
+	.schedule-table td,
+	.schedule-table th {
+		display: block;
+		width: auto;
+	}
+
+	.schedule-table thead {
+		display: none;
+	}
+
+	.schedule-table tr {
+		border: 1px solid var(--line-strong);
+		margin-bottom: 1rem;
+	}
+
+	.schedule-table td,
+	.schedule-table th {
+		border: none;
+		border-bottom: 1px solid var(--line);
+	}
+
+	.cell-time {
+		background: var(--ink);
+		color: #fff;
+		font-weight: 600;
+	}
+
+	/* Empty breakout cells add no value when stacked. */
+	.cell-session:empty {
+		display: none;
+	}
+
+	/* Label each track cell since the column header is hidden. */
+	.cell-session[data-track]::before {
+		content: attr(data-track);
+		display: block;
+		font-size: 1rem;
+		text-transform: uppercase;
+		letter-spacing: 0.04em;
+		color: var(--muted);
+		margin-bottom: 0.2rem;
+	}
+}
+
+/* ---------------------------------------------------------------------------
+   Print: clean black-on-white, avoid awkward page breaks.
+   ------------------------------------------------------------------------ */
+
+@media print {
+
+	body {
+		padding: 0;
+		font-size: 11pt;
+		color: #000;
+	}
+
+	.page-head,
+	.schedule,
+	.details,
+	.sponsors {
+		max-width: none;
+	}
+
+	.session-title,
+	.sponsor__name {
+		color: #000;
+	}
+
+	.schedule-table thead th {
+		background: #000 !important;
+		color: #fff !important;
+		-webkit-print-color-adjust: exact;
+		print-color-adjust: exact;
+	}
+
+	.cell-session {
+		background: transparent;
+	}
+
+	.schedule-table {
+		page-break-inside: auto;
+	}
+
+	.schedule-table tr,
+	.session-detail,
+	.sponsor {
+		page-break-inside: avoid;
+	}
+
+	.session-detail__back {
+		display: none;
+	}
+}
