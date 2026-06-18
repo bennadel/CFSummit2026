@@ -10,7 +10,7 @@
 		</title>
 		<link rel="shortcut icon" type="image/png" href="https://bennadel-cdn.com/favicon.png"></link>
 		<style type="text/css">
-			<cfinclude template="./index.css" />
+			<cfinclude template="./index.view.css" />
 		</style>
 	</head>
 	<body>
