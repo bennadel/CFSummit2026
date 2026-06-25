@@ -1,4 +1,3 @@
 .DS_Store
-app/data.json
 app/data.json.backup
-compile/inputs/*.json
+

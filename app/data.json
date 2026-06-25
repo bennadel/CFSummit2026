@@ -1,0 +1,1032 @@
+{
+  "conference": "Adobe ColdFusion Summit 2026",
+  "venue": "Bellagio, 3600 S Las Vegas Blvd, Las Vegas",
+  "sourceUrl": "https://cfsummit.adobeevents.com/agenda/",
+  "source": "https://cfsummit.adobeevents.com/agenda/ — Attendease API (sessions/presenters/rooms/venues/sponsors)",
+  "days": [
+    {
+      "day": 1,
+      "date": "June 22, 2026",
+      "sessions": [
+        {
+          "code": "133",
+          "title": "Breakfast",
+          "description": "",
+          "track": "General Room",
+          "topic": null,
+          "venue": "3600 S Las Vegas Blvd",
+          "date": "June 22, 2026",
+          "startTime": "08:00",
+          "endTime": "09:00",
+          "durationMinutes": 60,
+          "timezone": "PDT",
+          "speakers": [],
+          "sponsors": []
+        },
+        {
+          "code": "131",
+          "title": "Opening Keynote",
+          "description": "",
+          "track": "General Room",
+          "topic": null,
+          "venue": "3600 S Las Vegas Blvd",
+          "date": "June 22, 2026",
+          "startTime": "09:00",
+          "endTime": "10:15",
+          "durationMinutes": 75,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "0894d0b9-a96e-46b2-b8fd-68f39e5bd90f",
+              "name": "Vivek Kumar",
+              "company": "Adobe Systems",
+              "title": "",
+              "bio": "Vivek Kumar has over 24 years of experience in leading people, setting up teams, creating new products, evolving products over various releases, and taking the business forward. He manages the worldwide business for Adobe ColdFusion, Captivate, and Technical Communication products. He is responsible for product roadmap & development, customer success, partner relationships, and go-to-market strategy.",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/5d91f6b367c96b09bc12.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "101",
+          "title": "You Still Matter: Development in the Age of AI",
+          "description": "AI coding tools are everywhere. GitHub Copilot has 15 million users, Claude Code hit $2.5 billion in revenue in nine months, and headlines say developers are about to be replaced. But what does the data actually say? In this session, we cut through the hype with real numbers and a security professional's perspective on what AI-generated code actually looks like in production, and why 45% of AI-generated code introduces OWASP Top 10 vulnerabilities. The truth is that developers matter more than ever, but how you matter is changing. Walk away with a concrete action plan that increases your value, practical security practices that protect your applications, and the confidence that your domain knowledge, architectural judgment, and ColdFusion expertise are irreplaceable assets in the age of AI.",
+          "track": "AI",
+          "topic": "AI in Web Development",
+          "venue": "Bellagio Ball room 3&4",
+          "date": "June 22, 2026",
+          "startTime": "10:30",
+          "endTime": "11:20",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "487c0d95-7396-433d-8b1d-c8d38cf3a314",
+              "name": "Justin Scott",
+              "company": "Smart Communications",
+              "title": "",
+              "bio": "Justin is the Chief Information Security Officer at Smart Communications and has been working with ColdFusion for 26 years. His career has spanned application architecture and development, network engineering, systems administration, database management, as well as risk management and compliance. He resides in Vancouver, WA and when not working on technical matters enjoys reading and occasionally playing competitive dodgeball. He has previously spoken at Adobe Summit on Advanced Encryption.",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/59294d010e0676706e7c.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "100",
+          "title": "Hidden Gems in CF2025, a year later",
+          "description": "ColdFusion 2025 has been out for over a year now. If you're using it are you really taking advantage of all it offers? If you're still on 2023 or earlier, might there be more than the major new features that might entice you?\n\nIn this session, Charlie Arehart reprises his classic \"hidden gems\" approach to finding what's new that you might miss, like he's been doing since CF4.0.1. Some may be modest features that few would use, while others may be pretty big deals but which just don't get much press. There are always FAR more new things with each release than most people realize–usually several dozen, and CF2025 is no exception. And as always, there have been more changes in updates since its release.\n\nCharlie will identify such things, highlighting some, as well as discussing edition differences, pricing, migration issues, and of course pointing to resources for learning more.",
+          "track": "CF Core",
+          "topic": "ColdFusion Core",
+          "venue": "Monet 4",
+          "date": "June 22, 2026",
+          "startTime": "10:30",
+          "endTime": "11:20",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "64946e7d-7b94-4d7c-a5cd-4793bb7eafb0",
+              "name": "Charlie Arehart",
+              "company": "CArehart",
+              "title": "",
+              "bio": "A veteran server troubleshooter who’s worked in enterprise IT for more than three decades, Charlie Arehart (@carehart) is a longtime community contributor who as an independent consultant provides remote, short-term, and even on-demand troubleshooting/tuning assistance for organizations of all sizes and experience levels (carehart.org/consulting).",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/2562859682a099d20fdf.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "102",
+          "title": "Magic Links, and Passkeys, and SSO, oh my!",
+          "description": "Still clinging to usernames and passwords like it’s 2004? This session is your gentle (but firm) intervention.\n\nModern authentication has evolved far beyond “Forgot Password?” emails and the sticky note under your keyboard. Today’s users expect seamless, secure, and, most importantly, low-friction login experiences. That means magic links that feel like wizardry, passkeys that eliminate passwords entirely, and single sign-on options that let Apple, Google, and Microsoft do the heavy lifting.\n\nIn this session, we’ll walk through the growing authentication toolbox available to ColdFusion applications and how to actually implement it without sacrificing your sanity. We’ll cover:\n\n- Magic Link authentication flows (and how not to accidentally create a security nightmare)\n\n- Passkeys and WebAuthn. What they are, how they work, and why passwords are on borrowed time\n\n- “Login with” Apple, Google, and Microsoft. OAuth without the migraine\n\n- 2FA/MFA options that users won’t immediately resent\n\n- UX tradeoffs, recovery strategies, and edge cases nobody tells you about until production breaks at 2 AM\n\nExpect practical architecture guidance, implementation patterns, and real-world lessons learned the hard way... including what happens when authentication flows collide with legacy systems, compliance requirements, and users who absolutely will click the wrong thing.\n\nIf you’re building or modernizing authentication in a ColdFusion app and want fewer passwords, fewer support tickets, and fewer security regrets, this session will help you get there, with minimal wizard robes required.",
+          "track": "CF Ecosystem",
+          "topic": "ColdFusion Ecosystem",
+          "venue": "Bellagio Ball room 1",
+          "date": "June 22, 2026",
+          "startTime": "10:30",
+          "endTime": "11:20",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "09c2b46c-9780-4e70-a310-89aaa385b8dd",
+              "name": "David Byers",
+              "company": "Code Monkey Studios",
+              "title": "",
+              "bio": "David Byers has been a ColdFusion leader, developer, proponent, user group manager, community contributor, two-time presenter at CF Summit, and attendee to every in-person Summit since its inception. David has held C-level positions with Epicenter Consulting and Modloft, and promotes the modern use of ColdFusion in organizations, breaking the preconceptions and stigma of the platform. His goal is to become the ColdFusion Evangelist when Mark Takata hits the lottery and disappears, but only because he lives in Las Vegas and can't conveniently play the lottery himself.",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/1c4b5a50adb5ba147b42.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "137",
+          "title": "Break",
+          "description": "",
+          "track": "General Room",
+          "topic": null,
+          "venue": "3600 S Las Vegas Blvd",
+          "date": "June 22, 2026",
+          "startTime": "11:20",
+          "endTime": "11:35",
+          "durationMinutes": 15,
+          "timezone": "PDT",
+          "speakers": [],
+          "sponsors": []
+        },
+        {
+          "code": "103",
+          "title": "MVC With and Without a Framework",
+          "description": "So you've looked at CF Components, and kind of understand the basics of how they work. Everyone says \"frameworks are the way to go\", but there's still a big knowledge gap. Each framework has its own terminology, so how do you know where verbiage for one begins and the other one ends? Is \"Controller\" a Framework-1 specific thing? What about a \"Service Layer\" or a \"View\"? There's very little documentation available about the \"Model-View-Controller\" pattern for ColdFusion that is not specific to a framework, and that's often what causes the confusion for people newer to OO development.\n\nIn this multi-stage talk we will go over the following:\n\n- A basic application that's built using the Model-View-Controller design pattern, but does not use any specific framework to get there.\n- When using the MVC pattern by itself may be enough for your app.\n- Why going to a full fledged framework may be better, and how easy it is to get there, including real-world examples using a real framework you can download and use today.\n\n\n\n\nMain takeaways:\n\n- How do we go from procedural code and start writing Object Oriented code if we've never done it before?\n- What's a Model? What's a View? What's a Controller?\n- Are any of those terms specific to, say, Framework-1?\n- Or are they generic OO terms?\n- Is it any extra work to build an OO app instead of just doing things the \"old\" way?\n- Let's look at an OO app both with and without a framework so we can see how similar they really are.",
+          "track": "AI",
+          "topic": "AI in Web Development",
+          "venue": "Bellagio Ball room 3&4",
+          "date": "June 22, 2026",
+          "startTime": "11:35",
+          "endTime": "12:25",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "5b4a4328-cced-42b0-b92d-3088607d1253",
+              "name": "Nolan Erck",
+              "company": "South of Shasta Consulting",
+              "title": "",
+              "bio": "",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/bba38384c97fbfa5df3f.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "141",
+          "title": "Level Up Your CFML with new Language Enhancements",
+          "description": "Adobe CFML introduces a powerful set of language enhancements, including improved Java interoperability, native support for Sets, extensive AI capabilities, enhanced exception handling, Query-of-Queries (QoQ) performance improvements, and several other developer-focused features designed to boost productivity, improve code readability, and support modern application development.\n\nIn this session, we’ll explore the latest additions to the CFML language, covering new syntax improvements, developer-friendly capabilities, performance-focused updates, and enhancements that simplify writing clean, maintainable, and scalable applications.\n\nWhether you are modernizing existing applications or building new enterprise solutions, this talk will demonstrate how these advancements can streamline development workflows and elevate your overall CFML development experience. Join us for live demos, practical use cases, and a deep dive into the innovations shaping the future of Adobe CFML.",
+          "track": "CF Core",
+          "topic": "ColdFusion Core",
+          "venue": "Monet 4",
+          "date": "June 22, 2026",
+          "startTime": "11:35",
+          "endTime": "12:25",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "007fc716-bd39-4a78-aa78-c7472b0727d0",
+              "name": "Nikhil Dubey",
+              "company": "Adobe Systems",
+              "title": "",
+              "bio": "",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/1ff659e3f339faead3d0.png"
+            },
+            {
+              "id": "564873a4-8603-48be-8029-8969f664cf10",
+              "name": "Vikas Yadav",
+              "company": "Adobe Systems",
+              "title": "Senior Computer Scientist I",
+              "bio": "",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/e3062e6de02b517ebedc.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "104",
+          "title": "From Hosting to Intelligence: Modernizing Adobe ColdFusion on Google Cloud",
+          "description": "Deploying Adobe ColdFusion to Google Cloud Run is a game-changer for cost and scalability—but it’s just the beginning of the journey. In this session, we go beyond simple hosting to explore how ColdFusion 2025 can orchestrate a complete, modern cloud ecosystem without a total rewrite.\n\nWe will dissect CF-Brews, a reference architecture that proves ColdFusion can handle \"Big Data\" and AI workloads. You will learn how to:\n\n- Scale: Leverage Cloud Run for serverless, cost-efficient hosting.\nAnalyze: Use AlloyDB to query 100 million+ records in milliseconds for real-time insights.\n\n- Predict: Integrate Vertex AI (AutoML) to assess failure risks and drive proactive business logic.\n\n- Assist: Build the \"Brewery Assistant\" using Generative AI to chat with technical manuals and live data.\n\nJoin us to see how you can use standard CFML to build a system that perceives, predicts, acts, and communicates—transforming your app into a modern intelligence platform.",
+          "track": "CF Ecosystem",
+          "topic": "ColdFusion Ecosystem",
+          "venue": "Bellagio Ball room 1",
+          "date": "June 22, 2026",
+          "startTime": "11:35",
+          "endTime": "12:25",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "4a890b8b-cec6-47f7-9ea1-0677ea598455",
+              "name": "Aaron Rouse",
+              "company": "Google",
+              "title": "",
+              "bio": "Aaron is a NorthAm Strategic Architect for Data & AI at Google Cloud, where he serves as the strategic glue for large-scale digital transformations. Since joining Google in 2022, he has focused on helping enterprises unify their data and AI estates to drive real business value. However, his roots are deeply planted in the ColdFusion community—starting as an early Allaire customer in the 90s and spending over 20 years architecting mission-critical systems for the Oil & Gas industry. He now bridges these two worlds, showing how trusted platforms can power modern AI innovation.",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/0e90ed14f922c90d0c90.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "123",
+          "title": "Lunch",
+          "description": "",
+          "track": "General Room",
+          "topic": null,
+          "venue": "3600 S Las Vegas Blvd",
+          "date": "June 22, 2026",
+          "startTime": "12:25",
+          "endTime": "13:15",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [],
+          "sponsors": []
+        },
+        {
+          "code": "124",
+          "title": "ColdFusion AI: Powering the next generation of AI applications",
+          "description": "What does it take to build intelligent, enterprise-ready AI applications? In this talk, we'll explore the platform powering ColdFusion AI and the building blocks behind it—from AI Services and MCP to document intelligence, RAG, vector stores, and tool integrations. You'll see how these capabilities come together to enable scalable, secure, and production-ready AI experiences.But we're not stopping there. We'll also take you on a journey into what's next—AI agents that orchestrate tasks, workflows with humans in the loop, multimodal intelligence, smarter guardrails and deep research capabilities. Consider this a sneak peek into the future of ColdFusion AI Platform.",
+          "track": "General Room",
+          "topic": null,
+          "venue": "3600 S Las Vegas Blvd",
+          "date": "June 22, 2026",
+          "startTime": "13:15",
+          "endTime": "14:05",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "5c624049-99fa-4123-b8e2-737a61195629",
+              "name": "Charvi Dhoot",
+              "company": "Adobe",
+              "title": "",
+              "bio": "Charvi Dhoot is a Principal Product Manager for Adobe ColdFusion, where she is focused on building the next generation of capabilities for the ColdFusion platform. With over 15 years of experience spanning software development and product management across Speech AI, Machine Learning, and Community platforms, she brings a diverse perspective to product innovation. For the past three years, she has been leading product development for the ColdFusion platform, with a passion for empowering developers and enterprises to build intelligent, impactful applications.",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/3e6c282a09a94885b7ef.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "106",
+          "title": "AI Security for ColdFusion Developers: Risks, Real-World Attacks & Practical Defenses",
+          "description": "AI tools are accelerating development and transforming workflows, but they’re also introducing a new class of security risks. In this session we’ll look at some of the real world security risks ColdFusion developers should be aware of in 2026. Most importantly we’ll also look at practical ways to reduce these risks.",
+          "track": "AI",
+          "topic": "AI in Web Development",
+          "venue": "Bellagio Ball room 3&4",
+          "date": "June 22, 2026",
+          "startTime": "14:15",
+          "endTime": "15:05",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "730ae27b-e992-49b4-817b-540e3d60517f",
+              "name": "Pete Freitag",
+              "company": "Foundeo Inc.",
+              "title": "",
+              "bio": "Pete Freitag has more than two dozen years of experience building web applications with ColdFusion. In 2006 he started Foundeo Inc (foundeo.com), a ColdFusion consulting and products company. Pete helps clients develop and architect custom ColdFusion applications, as well as review and improve the performance and security of existing applications. He has also built several products and services for ColdFusion including a CFML Code Scanner called Fixinator (fixinator.app), a Web Application Firewall for ColdFusion called FuseGuard (fuseguard.com) and a ColdFusion server security scanning service called HackMyCF (hackmycf.com). Pete holds a BS in Software Engineering from Clarkson University.",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/60b082c4ddca565b5a0a.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "105",
+          "title": "Level Up Your Legacy CFML: Practical Features Hiding in Plain Sight",
+          "description": "Most legacy ColdFusion applications run critical business logic but rarely leverage the platform’s full potential.\n\nColdFusion has introduced powerful features over the years that many developers rarely use, leaving significant opportunities for improving performance, readability, and maintainability untapped.\n\nThis session explores high-impact, underused CFML capabilities such as higher-order functions, safe navigation operators, advanced queryExecute() patterns, built-in caching, parallel processing, and dynamic method handling — that can dramatically improve performance, readability, and maintainability.\nThrough a live refactoring demo of a legacy application module, attendees will learn how to safely modernize existing ColdFusion code without rewrites or framework migrations, using features already available in the platform.\n\nAttendees will see practical, low-risk strategies to modernize production apps without rewrites, making this session immediately actionable for any CF developer.",
+          "track": "CF Core",
+          "topic": "AI in Web Development",
+          "venue": "Monet 4",
+          "date": "June 22, 2026",
+          "startTime": "14:15",
+          "endTime": "15:05",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "20cb8027-2dc5-4bad-a97b-553d47608d5f",
+              "name": "Kevin Wright",
+              "company": "Kinetic InterActive",
+              "title": "",
+              "bio": "Through his consulting company, Kinetic InterActive, Kevin provides businesses insight into the use of technology to solve a variety of business challenges. Providing business workflow analysis, user experience design, website usability and custom software, Kevin helps organizations understand the importance of technology in today’s business environment. Past projects have included work for VirginMobile, NBC Universal, Fox Home Entertainment in addition to many local small businesses and startups",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/7e9399b681dbf4407603.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "107",
+          "title": "Modernizing ColdFusion Frontends: Time to Unwind",
+          "description": "Many legacy enterprise applications are trapped behind outdated jQuery & other legacy JS frontends. The standard advice of \"just rewrite it\" ignores the reality of business constraints. This talk bridges that gap by providing a highly educational look at *why* frontend architectures shifted, followed by a practical, open-source solution for ColdFusion developers. Drawing from Corbin Crutchley's experience writing *The Framework Field Guide* and maintaining massive JS ecosystem tools (Redux, TanStack), this talk focuses heavily on core concepts before introducing the tooling.",
+          "track": "CF Ecosystem",
+          "topic": "ColdFusion Ecosystem",
+          "venue": "Bellagio Ball room 1",
+          "date": "June 22, 2026",
+          "startTime": "14:15",
+          "endTime": "15:05",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "02e5c5b3-5d71-4c1d-b56f-5481b5848369",
+              "name": "Corbin Crutchley",
+              "company": "Immersive Homes",
+              "title": "",
+              "bio": "",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/6f1b29f8b55882bdc9b5.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "138",
+          "title": "Break",
+          "description": "",
+          "track": "General Room",
+          "topic": null,
+          "venue": "3600 S Las Vegas Blvd",
+          "date": "June 22, 2026",
+          "startTime": "15:05",
+          "endTime": "15:20",
+          "durationMinutes": 15,
+          "timezone": "PDT",
+          "speakers": [],
+          "sponsors": []
+        },
+        {
+          "code": "108",
+          "title": "Tokenomics: ROI and Metrics for Your AI Workflows",
+          "description": "Join Mark Takata, Senior Technical Evangelist for Adobe ColdFusion, as he shows you how to find ROI from your AI stacks. We’ll look at model-sizing, hidden costs, and building the metrics which matter to you and your AI powered applications.",
+          "track": "AI",
+          "topic": "AI in Web Development",
+          "venue": "Bellagio Ball room 3&4",
+          "date": "June 22, 2026",
+          "startTime": "15:20",
+          "endTime": "16:10",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "2bb4e77a-ae6e-4dc2-9caa-7b325878c379",
+              "name": "Mark Takata",
+              "company": "Adobe Systems",
+              "title": "",
+              "bio": "Mark Takata is the Senior Evangelist for Adobe ColdFusion. He brings 30 years of experience in more than a dozen programming languages to the role. Mark lives in West Sacramento, CA and enjoys video games, classic motorcycles, and outdoor sports.",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/9822efc7181d2395fbc2.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "109",
+          "title": "Inside the JVM: Solving Adobe ColdFusion Server Crashes and Performance Issues",
+          "description": "When ColdFusion servers crash, hang, or slow to a crawl, logs alone rarely tell the full story. This session walks through practical techniques for performing root cause analysis by analyzing heap dumps, thread dumps and other JVM metrics to diagnose and resolve server failures with confidence.",
+          "track": "CF Core",
+          "topic": "ColdFusion Core",
+          "venue": "Monet 4",
+          "date": "June 22, 2026",
+          "startTime": "15:20",
+          "endTime": "16:10",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "408948a9-6c9d-4228-ac64-f175abb009c0",
+              "name": "Dakota Clum",
+              "company": "xByte Cloud",
+              "title": "",
+              "bio": "Dakota is the CTO at xByte Cloud with a specialization in cloud and dedicated infrastructure solutions. With a deep background in ColdFusion server solutions, I’ve had the unique opportunity to deploy, tune and optimize hundreds of ColdFusion Enterprise server environments at scale within the Cloud.",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/4d6fd6eb22624712e388.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "110",
+          "title": "ColdFusion and Google Sheets : A match made in spreadsheet heaven",
+          "description": "What if you could build a useful reporting app… without actually building a front end?\n\nIn this session, I’ll show you how I use Google Sheets as a lightweight “app” that talks directly to a ColdFusion server through APIs. We’ll walk through setting up a Sheet that can both send data to CF and pull data back in, so it becomes more than just a spreadsheet — it becomes part of your application.\n\nFrom there, we’ll use Google Sheets’ built-in charts, filters, and sharing tools to spin up dashboards and reports with almost no design work. No custom UI. No charting library to wire up. Just practical, fast results.\n\nIf you’ve ever needed better reporting but didn’t want to spend days building screens for it, this approach might save you a lot of time.",
+          "track": "CF Ecosystem",
+          "topic": "ColdFusion Ecosystem",
+          "venue": "Bellagio Ball room 1",
+          "date": "June 22, 2026",
+          "startTime": "15:20",
+          "endTime": "16:10",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "e749a432-e4f4-4112-aca7-21d050bf9585",
+              "name": "Dave Ferguson",
+              "company": "Majorkey Technologies",
+              "title": "",
+              "bio": "Dave has spent the majority of his life living in sunny Southern California. Over the past, almost 20 years he has worked in information technology after his attempt at being a career restaurant manager failed miserably. He has spent the majority of that time specializing in large enterprise-class systems. His primary areas of focus have been around process improvement, development life cycle, and standards implementation. He also enjoys the challenges of finding solutions to complicated issues. In his free time, he works on smaller pet projects and continues his training in TaeKwonDo.",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/e1d25c344601a052c61f.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "125",
+          "title": "AI Panel Discussion - From pilots to platform: data, delivery, and trust in enterprise AI",
+          "description": "The experiments are simple; the outcomes are not. In this session, senior leaders from a range of organizations and backgrounds discuss what it takes to connect AI to real business and operational data while meeting expectations for safety, reliability, and accountability. The conversation covers what “production” means in practice, how teams build and run these systems with discipline, and how hiring, roles, and ways of working are evolving in 2026. The opening segment is moderated, and a substantial portion of the time is reserved for audience Q&A audience so you can connect the discussion to your own stack, roadmaps, and constraints.",
+          "track": "General Room",
+          "topic": null,
+          "venue": "3600 S Las Vegas Blvd",
+          "date": "June 22, 2026",
+          "startTime": "16:30",
+          "endTime": "17:30",
+          "durationMinutes": 60,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "de6903bd-c454-4c6e-9269-7895339cc26f",
+              "name": "Amit Dayal",
+              "company": "Adobe Systems",
+              "title": "VP & GM, Print, Publish & Digital Learning",
+              "bio": "Amit Dayal is the Vice President and General Manager of the Digital Learning, Advertising and Publishing (D-ALP) Group at Adobe. Amit has been in this role for 6+ years leading strategy, product management, technology, marketing, customer success and sales for a portfolio of products including Adobe Adtech products (Demand side platform and Search Advertising), Digital Learning products (Adobe Learning Manager, Captivate and Connect) along with Print and Publishing products.\n\nAmit brings decades of experience leading global product and technology initiatives at large enterprises such as Yahoo, Samsung, and Oracle. Amit also led product management at multiple early-stage Silicon Valley startups including one that he co-founded.\n\nAmit received a Bachelor of Technology in Computer Science and Engineering from the Indian Institute of Technology, Roorkee, India. Additionally, Amit received his Master of Science from UC Santa Barbara and an MBA from the Haas school at UC Berkeley.",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/4085b03f5ef4b369b516.png"
+            },
+            {
+              "id": "f72f4ecd-f4a0-414e-a7d9-96b0ed94f023",
+              "name": "Alex Yablonsky",
+              "company": "Savvy Solutions",
+              "title": "CEO",
+              "bio": "Alex Yablonsky is the CEO of Savvy Solutions, a specialized IT staffing and talent solutions firm focused on connecting enterprise organizations with top technology professionals. With a strong background in recruiting and workforce strategy, Alex has built Savvy Solutions around delivering high-quality IT talent for large corporations across a wide range of industries. He has helped organizations build scalable business processes to support the growth of high-performing teams and brings extensive market knowledge across the technology and staffing landscape. Alex is passionate about creating long-term partnerships, helping companies scale effectively, and driving innovation through strategic talent solutions.",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/6ff599b90ce74ab4572a.png"
+            },
+            {
+              "id": "0e896b49-eb97-4daf-9f5d-863e7613e887",
+              "name": "Anastasia (Stasia) Zamyshlyaeva",
+              "company": "GitKraken",
+              "title": "VP of Engineering",
+              "bio": "Anastasia Zamyshlyaeva is VP of Product and Engineering at GitKraken, the AI-powered developer experience platform trusted by 40+ million developers at 100,000 organizations worldwide. Previously, Stasia co-founded Reltio — the master data management leader recently acquired by SAP — and helped to grow it into an award-winning SaaS company serving Global 2000 customers. She has also led engineering and product organizations at McAfee and Redpanda Data, and has been recognized as a Women of Influence honoree and an ELITE Data Miner.",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/d14d6936b6645d20de44.png"
+            },
+            {
+              "id": "0f3aefbb-ff40-4226-8ca7-a0b42f617382",
+              "name": "David Timczyk",
+              "company": "",
+              "title": "Chief Technology Officer",
+              "bio": "David Timczyk is a technology executive, software architect, and innovation leader with more than 20 years of experience leading digital transformation initiatives across manufacturing, engineering, and enterprise operations. A long-time member of the ColdFusion community and a Certified ColdFusion Specialist, David has spent much of his career developing enterprise business systems and modern application platforms using Adobe ColdFusion.\nMost recently, David served as Chief Technology Officer at Orbital Engineering, where he founded and led the company’s Technology and Innovation division, building multidisciplinary capabilities spanning Artificial Intelligence, software development, advanced field technology, GIS, and business intelligence. During his tenure, he focused on aligning emerging technologies with business strategy, modernizing enterprise systems, and advancing practical AI adoption across engineering and operational environments. His work included the development of conversational AI platforms, enterprise knowledge retrieval systems, operational automation initiatives, and AI-driven digital services designed to improve safety, efficiency, and decision-making at scale.\nPrior to Orbital, David spent 18 years at Moderne Glass, ultimately serving as Vice President of Technology, where he led software development and research and development efforts that transformed manufacturing operations through automation, machine learning, and advanced digital production systems. During his tenure, he architected and developed enterprise ERP and manufacturing platforms leveraging ColdFusion, including a machine-learning-driven production scheduling system that streamlined end-to-end manufacturing operations and became a key competitive advantage for the organization.\nDavid holds a bachelor’s degree in Software Engineering and a master’s degree in Engineering Management from Robert Morris University. He brings a unique perspective that combines deep hands-on software development expertise with executive leadership in enterprise technology strategy, making him a strong voice on digital transformation, AI adoption, software product strategy, and the real-world opportunities and challenges of implementing emerging technologies within modern organizations.",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/f79fc5b2c86e8dc271d2.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "126",
+          "title": "Party",
+          "description": "",
+          "track": "General Room",
+          "topic": null,
+          "venue": "3600 S Las Vegas Blvd",
+          "date": "June 22, 2026",
+          "startTime": "18:00",
+          "endTime": "20:00",
+          "durationMinutes": 120,
+          "timezone": "PDT",
+          "speakers": [],
+          "sponsors": []
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "June 23, 2026",
+      "sessions": [
+        {
+          "code": "134",
+          "title": "Breakfast",
+          "description": "",
+          "track": "General Room",
+          "topic": null,
+          "venue": "3600 S Las Vegas Blvd",
+          "date": "June 23, 2026",
+          "startTime": "08:00",
+          "endTime": "09:00",
+          "durationMinutes": 60,
+          "timezone": "PDT",
+          "speakers": [],
+          "sponsors": []
+        },
+        {
+          "code": "127",
+          "title": "Opening Keynote",
+          "description": "As Adobe’s Senior Director of Education Initiatives, he spends a considerable amount of time teaching, talking, and writing about creativity and digital literacy and the future of education, and provides feedback to help shape the future direction of Adobe products. And, in his spare time, Ben leads a high-school robotics program at a local Michigan high-school.\nBen is the author of over 40 books, including the world’s best-selling SQL book, as well as titles on topics as diverse as Adobe Express in the classroom, creative problem-solving using Python for game development, Regular Expressions, and mobile and web development.\nOver a million copies of his books are in print in English, and titles have been translated into 16 additional languages. Many of these titles are used as textbooks in colleges and universities worldwide. Through his books and videos Ben has taught coding skills to over a million people.\n\nBen has decades of experience in the tech space in product design and development, support, training, and marketing. Ben is also a successful entrepreneur with experience creating, building, and selling start-ups. He is a sought-after public speaker, a writer and blogger, and he presents on education and development topics worldwide.",
+          "track": "General Room",
+          "topic": null,
+          "venue": "3600 S Las Vegas Blvd",
+          "date": "June 23, 2026",
+          "startTime": "09:00",
+          "endTime": "10:00",
+          "durationMinutes": 60,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "1ed77f7f-22fd-4cb3-bf78-f83703eccefd",
+              "name": "Ben Forta",
+              "company": "Adobe",
+              "title": "Senior Director of Education Initiatives",
+              "bio": "",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/9a6cbbe293b476a3447a.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "136",
+          "title": "Beyond the Prompt: AI Stewardship at Scale",
+          "description": "Now that you can rapidly develop any AI feature you want to in Adobe ColdFusion... native LLM integration, RAG, MCP-powered agents, built-in guardrails and monitoring... the constraint isn't capability anymore. It's judgment. Which AI features should you actually build? How do you weigh ROI against compliance and risk exposure? And how do you run them responsibly once they're in production?\n\nThis session is the business and governance companion to CF's new AI capabilities. Drawing on AI experience across regulated public-sector and private enterprise environments, you'll get a practical playbook for picking AI use cases that survive contact with reality, building governance that doesn't strangle innovation, and putting guardrails in place before an incident forces the conversation. You'll leave with a framework for evaluating AI opportunities against business value, risk, and operational fit... and a clearer view of what separates AI work that scales, from work that barely makes it past the demo.",
+          "track": "AI",
+          "topic": "AI in Web Development",
+          "venue": "Bellagio Ball room 3&4",
+          "date": "June 23, 2026",
+          "startTime": "10:15",
+          "endTime": "11:00",
+          "durationMinutes": 45,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "92e688c1-66d8-4efe-878e-02625747c236",
+              "name": "Scott Bennett",
+              "company": "PALADEM",
+              "title": "Founder & President",
+              "bio": "Scott Bennett is the founder and president of PALADEM, a software consultancy he has run since 2001, and currently serves as CIO for a state government agency. He is the Chair of the leadership council that writes and approves state-level technology policy covering Idaho's 16,000 state employees. He has evaluated AI tools and use cases across public and private sector engagements, and contributed to Boise State University-led efforts to coordinate AI adoption across Idaho. Across his 26-year career, Scott has held senior technology and CIO-level positions in both public and private sectors. He holds an AI certification from MIT CSAIL and is the creator of the Software Stewardship Framework, an eight-pillar methodology for governing modern software and AI development.",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/ddc8d2e3a140482f29bf.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "113",
+          "title": "Revolutionizing Monitoring with AI: A Journey Towards Proactive Problem-Solving",
+          "description": "This presentation offers a deep dive into the transformative potential of AI in application monitoring. We explore the shift from traditional reactive approaches to proactive, AI-driven monitoring. Highlighting FusionReactor's OpsPilot capabilities, we discuss how AI, supported by dynamic application instrumentation, offers real-time insights and anticipates problems before they impact performance. Join us as we unveil the future of monitoring, where AI simplifies complexity, enhances problem-solving, and paves the way for self-driving observability.",
+          "track": "CF Core",
+          "topic": "ColdFusion Core",
+          "venue": "Monet 4",
+          "date": "June 23, 2026",
+          "startTime": "10:15",
+          "endTime": "11:00",
+          "durationMinutes": 45,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "3994081b-9641-4882-9fca-8103b69d99db",
+              "name": "David Tattersall",
+              "company": "Intergral",
+              "title": "",
+              "bio": "David Tattersall has been in working in IT for over 30 years. Since co-founding Intergral in 1998, he focused on company management, business development and sales & marketing. Intergral has become a leader in server monitoring and application performance monitoring (APM) solutions in the ColdFusion / Java segment. His flagship product – FusionReactor – www.fusion-reactor.com is used on over 25,000 production servers and has been purchased by over 5,000 customers.",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/ea5402ccf8f58bf0b7b4.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "112",
+          "title": "Modern Frontends with React: An Incremental Path for ColdFusion Teams",
+          "description": "ColdFusion apps deliver reliably, but modern UIs often need more interactivity than server-rendered HTML provides. The strangler fig pattern bridges this gap by letting you migrate frontend slices one at a time. In this talk, we'll explore how to introduce React into a ColdFusion app along natural domain boundaries. We'll walk through picking your first slice, wiring React to your CF backend, and scaling up gradually. We'll also cover why React fits this pattern especially well as it's designed for gradual adoption, has the largest frontend ecosystem, and uses a component model familiar to anyone who's built CFCs.",
+          "track": "CF Ecosystem",
+          "topic": "ColdFusion Ecosystem",
+          "venue": "Bellagio Ball room 1",
+          "date": "June 23, 2026",
+          "startTime": "10:15",
+          "endTime": "11:00",
+          "durationMinutes": 45,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "d11bbe37-3c82-437a-acb7-84d7b58e29e0",
+              "name": "Madeline Hou",
+              "company": "Gemini Legal",
+              "title": "",
+              "bio": "",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/ac66aa07149d49aef612.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "139",
+          "title": "Break",
+          "description": "",
+          "track": "General Room",
+          "topic": null,
+          "venue": "3600 S Las Vegas Blvd",
+          "date": "June 23, 2026",
+          "startTime": "11:00",
+          "endTime": "11:15",
+          "durationMinutes": 15,
+          "timezone": "PDT",
+          "speakers": [],
+          "sponsors": []
+        },
+        {
+          "code": "114",
+          "title": "Tooling Up Your AI Agents: Turning ColdFusion + APIs into Agent Superpowers",
+          "description": "Building an AI Agent proof of concept is easy. Getting it production ready with enterprise grade security, guardrails, and most importantly responsible AI practices is where things get tricky. In this session you will learn how to build AI Agents with your existing applications and expose your ColdFusion applications, API's and logic as tools for agent consumption.",
+          "track": "AI",
+          "topic": "AI in Web Development",
+          "venue": "Bellagio Ball room 3&4",
+          "date": "June 23, 2026",
+          "startTime": "11:15",
+          "endTime": "12:05",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "03ecfe99-61c2-4f95-a692-34e9ace777fc",
+              "name": "Michael Hayes",
+              "company": "Media3",
+              "title": "",
+              "bio": "Michael Hayes is a seasoned technology expert with deep experience in software development, infrastructure automation, and cybersecurity. Specializing in ColdFusion, Azure integrations, RESTful APIs, and automated tooling, Mike combines innovative use of AI technologies like OpenAI with structured programming to create intelligent, real-time mechanisms. He has extensive expertise in optimizing databases, crafting automated system solutions with PowerShell, and streamlining cloud-based infrastructure deployments. With a passion for turning complex technical challenges into streamlined, efficient solutions, Mike is dedicated to empowering development teams to build secure, robust, and scalable applications.",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/6435ccfdc5f96f1ba95b.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "122",
+          "title": "Migrating apps to ColdFusion 2025 from earlier versions",
+          "description": "While CF2025 has been out since Feb 2025, many orgs may still only now be considering moving to it, and whether from CF2023 CF2021, CF2018, or earlier. What compatibility issues might trip you up? What will NEED to change, or what mitigation options might exist to negate such need--and at what tradeoff? And what tools and resources might help? The talk will focus on the differences between CF2025 and each of those CF versions folks may be migrating from.\n\nIn the session, veteran CF troubleshooter Charlie Arehart will share from his experience helping folks make such migrations over the past year+ (and for years before with the previous CF versions), in quick engagements as an independent consultant or while providing free assistance to the CF community. (Note that he has previously given related talks on installing CF--as well as on migrating CF admin settings among releases, which you should consider viewing also at carehart.org/presentations.)",
+          "track": "CF Core",
+          "topic": "ColdFusion Core",
+          "venue": "Monet 4",
+          "date": "June 23, 2026",
+          "startTime": "11:15",
+          "endTime": "12:05",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "64946e7d-7b94-4d7c-a5cd-4793bb7eafb0",
+              "name": "Charlie Arehart",
+              "company": "CArehart",
+              "title": "",
+              "bio": "A veteran server troubleshooter who’s worked in enterprise IT for more than three decades, Charlie Arehart (@carehart) is a longtime community contributor who as an independent consultant provides remote, short-term, and even on-demand troubleshooting/tuning assistance for organizations of all sizes and experience levels (carehart.org/consulting).",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/2562859682a099d20fdf.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "115",
+          "title": "Integrating jQuery DataTables with ColdFusion: A Secure, Scalable Server-Side Pattern",
+          "description": "Many ColdFusion developers use DataTables for rich tabular interfaces, but most examples rely on client-side datasets that don’t scale. This session demonstrates a practical, production-ready approach to integrating jQuery DataTables with ColdFusion using server-side processing.\n\nAttendees will learn how to build a secure ColdFusion CFC endpoint that supports paging, sorting, and global search while preventing injection vulnerabilities. The session covers safe ORDER BY whitelisting, parameterized filtering, intelligent caching strategies, and row-limit enforcement to protect against abuse. It also addresses recent ColdFusion runtime changes affecting remote method argument matching and how to properly handle DataTables’ nested request parameters.\n\nOn the front end, we’ll configure DataTables in server-side mode with Bootstrap styling, column mapping, and custom renderers—demonstrating a clean separation between UI and backend responsibilities.\n\nParticipants will leave with a reusable architectural pattern suitable for enterprise ColdFusion applications handling large datasets.",
+          "track": "CF Ecosystem",
+          "topic": "ColdFusion Ecosystem",
+          "venue": "Bellagio Ball room 1",
+          "date": "June 23, 2026",
+          "startTime": "11:15",
+          "endTime": "12:05",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "0d07be3f-c053-47e4-8b1f-224361f5fe41",
+              "name": "Larry Lyons",
+              "company": "lyonsmorris.com",
+              "title": "",
+              "bio": "Larry Lyons is an Adobe Certified ColdFusion Professional with over 20 years of experience designing, modernizing, and scaling enterprise web applications. He has delivered secure, high-performance ColdFusion solutions for government, nonprofit, and commercial organizations. Larry specializes in modern and legacy ColdFusion development, front-end integration, and relational and NoSQL databases. His work spans API integrations, large-scale system migrations, performance tuning, and Section 508 compliance. Known for a security-first, architecture-driven mindset, he focuses on practical, scalable patterns that solve real-world enterprise challenges. An active member of the ColdFusion community, Larry regularly contributes to technical discussions, knowledge sharing, and peer mentoring, supporting the continued growth and modernization of the CFML ecosystem.",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/3e5dd55201aa0030926c.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "123",
+          "title": "Lunch",
+          "description": "",
+          "track": "General Room",
+          "topic": null,
+          "venue": "3600 S Las Vegas Blvd",
+          "date": "June 23, 2026",
+          "startTime": "12:05",
+          "endTime": "13:00",
+          "durationMinutes": 55,
+          "timezone": "PDT",
+          "speakers": [],
+          "sponsors": []
+        },
+        {
+          "code": "117",
+          "title": "CLAUDE.md and ColdFusion",
+          "description": "Claude Code AI Agents from Anthropic have been coding up a storm, but are they being helpful or harmful? Setting guardrails and guidelines for AI Agents are the most important thing you can do to get the most productive and helpful results. Come find out how to use the CLAUDE.md file to get the best results from ColdFusion AI Agents.",
+          "track": "AI",
+          "topic": "AI in Web Development",
+          "venue": "Bellagio Ball room 3&4",
+          "date": "June 23, 2026",
+          "startTime": "13:00",
+          "endTime": "13:50",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "a420c741-26b8-4845-9743-7f750f6c6a3f",
+              "name": "Kevin Schmidt",
+              "company": "Rock Ridge Digital, LLC",
+              "title": "",
+              "bio": "",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/93d9adcf161184d4b0e0.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "116",
+          "title": "From Monthly Meltdowns to Daily Deploys: Taming Legacy ColdFusion with Feature Flags",
+          "description": "Every ColdFusion developer has been there: you’re tasked with updating a legacy codebase where a single change in a CFC might unexpectedly break a scheduled task or a reporting module miles away.\n\nThe result? “Deployment Anxiety” and a release calendar that moves at a snail’s pace.\n\nIn this session, I will share our team’s journey of breaking free from the “Big Bang” release cycle using Feature Flags. We will walk through the evolution of our strategy—starting with a simple, homegrown CFML database toggle and eventually scaling to a sophisticated implementation using Unleash.\n\nKey takeaways from this session include:\n\n- The “Safety Net” Strategy: How to wrap high-risk code in flags to ensure you can “kill” a failing feature in milliseconds without a rollback.\n\n- Testing in Production: Why the best staging environment is actually production (if you have the right toggles in place).\n\n- The Homegrown vs. Pro Debate: A look at our migration from a custom FeatureService.cfc to an enterprise flag management platform.\n\n- Gradual Rollouts: How to release a new module to 5% of your users to monitor performance before a global launch.\n\n- Practical CFML Examples: See code snippets of how to implement flag checks within your logic and how to handle “flag debt” so your code stays clean.\n\nWhether you are maintaining a 15-year-old legacy app or building a modern CFML API, you’ll leave this session with a roadmap to release faster, safer, and with significantly less stress.",
+          "track": "CF Core",
+          "topic": "ColdFusion Core",
+          "venue": "Monet 4",
+          "date": "June 23, 2026",
+          "startTime": "13:00",
+          "endTime": "13:50",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "7e154289-666c-420a-b437-ca7822ba2c53",
+              "name": "Guust Nieuwenhuis",
+              "company": "We Are North",
+              "title": "",
+              "bio": "Guust Nieuwenhuis is a Full Stack Web Wizard with experience in a wide range of technologies. Over the last couple of years, he has been involved in projects for various clients like the European Commission, NSHQ (NATO), Adobe, AS Adventure Group, NS (Dutch railways), CZ Groep, Proximus, Avery Dennison, ZilliZ and Mediagenix. Through We Are North, he does 'Customization-As-A-Service'. They don't build from scratch, but find the best solutions out there and tailor them to their customers' business needs. In doing so, they never lose sight of the goal of the client. In his free time, Guust play the double bass and drums, cross the forest on his mountain bike and coaches the youth at his local football club (where he's a board member as well). He like spending time with my wife and two kids or meeting friends for a chat, game or drink. When Guust still have some time left, he mainly spends it behind his computer to fulfil his hunger for the latest trends in IT.",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/c6a440f7035463601a24.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "118",
+          "title": "Scaling ColdFusion Systems with AWS SNS and SQS",
+          "description": "As ColdFusion applications grow, traditional scheduled task-driven batch processing can quickly become a bottleneck. What starts as a simple, reliable approach can evolve into a system constrained by time windows, limited throughput, and increasing operational complexity. In this session, we’ll walk through how one of our legacy batch processing systems, which was hitting the limits of what could be processed in a 24-hour cycle, was rebuilt into a scalable, parallelized system using AWS SNS and SQS.",
+          "track": "CF Ecosystem",
+          "topic": "ColdFusion Ecosystem",
+          "venue": "Bellagio Ball room 1",
+          "date": "June 23, 2026",
+          "startTime": "13:00",
+          "endTime": "13:50",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "9ee25a37-2a79-4419-85ff-75a8f18eb7b6",
+              "name": "Matt Mersing",
+              "company": "Semify",
+              "title": "",
+              "bio": "",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/d5ea84e7ee9cdbeec705.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "120",
+          "title": "Semantic Search and Vector Queries in ColdFusion Applications",
+          "description": "Search is evolving beyond exact text matching. Vector stores and embeddings allow applications to understand data based on meaning rather than keywords alone.\n\nIn this session, we’ll explore how semantic search and vector queries can be used inside ColdFusion applications to solve practical search and retrieval problems. Through real-world examples, we’ll look at how vector embeddings work, when they are useful, and how they can be integrated into modern ColdFusion workflows.\n\nThe focus will be on building search experiences that help users find relevant information even when their query doesn’t exactly match the stored text; whether that’s logs, documentation, support content, or other text-based data.",
+          "track": "AI",
+          "topic": "AI in Web Development",
+          "venue": "Bellagio Ball room 3&4",
+          "date": "June 23, 2026",
+          "startTime": "14:05",
+          "endTime": "14:55",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "e749a432-e4f4-4112-aca7-21d050bf9585",
+              "name": "Dave Ferguson",
+              "company": "Majorkey Technologies",
+              "title": "",
+              "bio": "Dave has spent the majority of his life living in sunny Southern California. Over the past, almost 20 years he has worked in information technology after his attempt at being a career restaurant manager failed miserably. He has spent the majority of that time specializing in large enterprise-class systems. His primary areas of focus have been around process improvement, development life cycle, and standards implementation. He also enjoys the challenges of finding solutions to complicated issues. In his free time, he works on smaller pet projects and continues his training in TaeKwonDo.",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/e1d25c344601a052c61f.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "119",
+          "title": "Schrodinger’s Backup: Is Your Backup Really a Backup?",
+          "description": "We work in an industry where pretty much everything needs to be backed up. Our code. Our databases. Our webservers. Our file servers. Even our network configurations. Everything.\n\nThe worst time to find out you’ve got a problem with your backup system is when everything has gone sideways and you need to bring it all back online RIGHT NOW.\n\nCan you do it?\n\n¯\\_(ツ)_/¯\n\nIn this session I’ll hopefully convince you that you don’t know if your Backup is alive or dead if you haven’t tried to Restore it.",
+          "track": "CF Core",
+          "topic": "ColdFusion Core",
+          "venue": "Monet 4",
+          "date": "June 23, 2026",
+          "startTime": "14:05",
+          "endTime": "14:55",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "aed55001-9965-4f4f-a3cf-ab63311d8124",
+              "name": "Shawn Oden",
+              "company": "Peraton",
+              "title": "",
+              "bio": "Back in the olden days, before that thing we call Y2K, I was a pilot, but then I accidentally became a programmer. And now I'm a data monkey. Nearly all of my career has been spent working in Background Screening, Healthcare, Insurance, Government or Military, where cybersecurity has played a fairly heavy role. I've learned quite a bit about quite a lot, and my interest has been piqued in more topics than I can ever hope to master. On the current step of my adventure, I find myself on the path as a DBA for the U.S. Army. And I'm still more curious than is probably good for me.",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/e00b42172d8fdbc677fe.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "121",
+          "title": "How to create a \"J.A.R.V.I.S.\" for your codebase using some of the new AI features in ColdFusion",
+          "description": "In this session, we will explore the idea of ingesting a codebase into a vector database. We will then use some of the new AI features in ColdFusion to interact with the codebase; essentially, we will treat the codebase as a \"database\" and have ColdFusion return information about your codebase by using prompts. In the process, we will see the tool calls, MCP usage, and LLM calls and other AI features in action using ColdFusion.",
+          "track": "CF Ecosystem",
+          "topic": "ColdFusion Ecosystem",
+          "venue": "Bellagio Ball room 1",
+          "date": "June 23, 2026",
+          "startTime": "14:05",
+          "endTime": "14:55",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "7020b841-6e68-44d6-bbab-280ca5534871",
+              "name": "Monte Chan",
+              "company": "Shoes For Crews",
+              "title": "",
+              "bio": "Monte Chan is currently a Senior ColdFusion Developer at CF Webtools. He has been programming in ColdFusion since version 4.5 back in 1999. He was a co-manager of the Alamo Area ColdFusion User Group from 2008 to 2010. In his free time, he enjoys learning any web development related technologies or just programming languages he can put his hands on. He also enjoys running marathons; he does not run fast; he just runs🙂. He currently resides in San Antonio, TX with his beautiful wife and three rescue dogs (two chiweenies and one pure-bred chihuahua).",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/ace9c39dc12fbe0877da.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "140",
+          "title": "Break",
+          "description": "",
+          "track": "General Room",
+          "topic": null,
+          "venue": "3600 S Las Vegas Blvd",
+          "date": "June 23, 2026",
+          "startTime": "14:55",
+          "endTime": "15:15",
+          "durationMinutes": 20,
+          "timezone": "PDT",
+          "speakers": [],
+          "sponsors": []
+        },
+        {
+          "code": "128",
+          "title": "Using Claude Cowork for Performance Tuning",
+          "description": "Everyone is buzzing about coding tools, but what about the less common administration tasks like tuning database performance, fixing intermittent errors, finding and correcting security vulnerabilities, or capacity planning? AI can help in those areas too! In this session we will dive deep into Claude Cowork and explore its capabilities to assist with these tasks and more to unlock massive gains for even the most experience developers and administrators",
+          "track": "AI",
+          "topic": "AI in Web Development",
+          "venue": "Bellagio Ball room 3&4",
+          "date": "June 23, 2026",
+          "startTime": "15:15",
+          "endTime": "16:05",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "487c0d95-7396-433d-8b1d-c8d38cf3a314",
+              "name": "Justin Scott",
+              "company": "Smart Communications",
+              "title": "",
+              "bio": "Justin is the Chief Information Security Officer at Smart Communications and has been working with ColdFusion for 26 years. His career has spanned application architecture and development, network engineering, systems administration, database management, as well as risk management and compliance. He resides in Vancouver, WA and when not working on technical matters enjoys reading and occasionally playing competitive dodgeball. He has previously spoken at Adobe Summit on Advanced Encryption.",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/59294d010e0676706e7c.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "135",
+          "title": "The Kitchen Async: Comparing & Converting Client Side JavaScript Threading to ColdFusion Futures Workflow Patterns",
+          "description": "Join Adeyemi Richards, senior polymath developer and educator, as he explains multi-threading in client-side JavaScript and compares/contrasts server-side ColdFusion asynchronous threaded workflows. He’ll explain the benefits and downsides of each and describe how to move client-side worker-based JS threading to performant ColdFusion Asynchronous programming using the new runAsync features and chaining.",
+          "track": "CF Core",
+          "topic": "ColdFusion Core",
+          "venue": "Monet 4",
+          "date": "June 23, 2026",
+          "startTime": "15:15",
+          "endTime": "16:05",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "b78d2c6b-9c1a-4cbd-b396-c6149bd95277",
+              "name": "Adeyemi Richards",
+              "company": "TenYour",
+              "title": "",
+              "bio": "",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/bc9fdb88d5323b186900.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "132",
+          "title": "Do Even More With HTML!",
+          "description": "Your web browser can do more than you think.\n\nHTML, JavaScript, and CSS continue to evolve with powerful new features that make it easier than ever to build modern web applications — often without relying on third party libraries. Instead of adding jQuery and dozens of plugins that increase complexity and hurt performance, learn how to use modern browser capabilities that are already built in.\n\nIn this session, we’ll explore some of the latest additions to HTML, JavaScript, and CSS that can immediately improve your codebase with zero installation or configuration required.\n\nAnd yes — everything covered is fully compatible with your ColdFusion applications.\n\nTarget Audience\n\nFront-end developers familiar with the basics of HTML, CSS, and JavaScript who want to level up their skills using modern browser functionality.\n\nAssumed Knowledge\n\nAttendees should be comfortable with HTML and CSS fundamentals. Familiarity with JavaScript concepts such as functions, scope, callbacks, and classes will also be helpful.\n\nMain Takeaways\n\nUse JavaScript to control gamepads, create music, manage video quality, push server messages, and more\nLearn modern CSS features such as if() statements, grid lanes, and time-relative pseudo-selectors\n\nCreate your own custom HTML tags\n\nExplore testing approaches for client-side code along with additional tips and best practices",
+          "track": "CF Ecosystem",
+          "topic": "ColdFusion Ecosystem",
+          "venue": "Bellagio Ball room 1",
+          "date": "June 23, 2026",
+          "startTime": "15:15",
+          "endTime": "16:05",
+          "durationMinutes": 50,
+          "timezone": "PDT",
+          "speakers": [
+            {
+              "id": "a74397e8-689e-4c67-8a38-1cafe49dfa1d",
+              "name": "Nolan Erck",
+              "company": "South of Shasta Consulting",
+              "title": "",
+              "bio": "",
+              "photoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/3bed5e10-1f98-4fe6-be6a-4939991e38a6/upload/content/94fb71cfa021640db7a5.png"
+            }
+          ],
+          "sponsors": []
+        },
+        {
+          "code": "129",
+          "title": "Closing Keynote",
+          "description": "",
+          "track": "General Room",
+          "topic": null,
+          "venue": "3600 S Las Vegas Blvd",
+          "date": "June 23, 2026",
+          "startTime": "16:15",
+          "endTime": "16:45",
+          "durationMinutes": 30,
+          "timezone": "PDT",
+          "speakers": [],
+          "sponsors": []
+        }
+      ]
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Coalesce",
+      "level": "Platinum",
+      "url": "https://coalescesolutions.com/",
+      "description": "A provider of secure cloud solutions, systems integration, and compliance services, Coalesce specializes in AWS Marketplace, cybersecurity, cloud-native development, and Adobe ColdFusion services. They cater to both public and private sector clients, helping organizations transition to and optimize cloud infrastructures.",
+      "logoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/116b95bd-7601-4fe4-9fbe-880b6591fca7/upload/content/42202ccd9fae7de0d476.png"
+    },
+    {
+      "name": "FusionReactor",
+      "level": "Platinum",
+      "url": "https://www.fusion-reactor.com/",
+      "description": "FusionReactor offers a powerful application performance monitoring (APM) tool that provides deep insights into application performance and reliability. It is designed for developers and DevOps teams to quickly identify issues and optimize system performance, making it a popular choice among ColdFusion developers.",
+      "logoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/116b95bd-7601-4fe4-9fbe-880b6591fca7/upload/content/ecf888d77dcab52f514a.png"
+    },
+    {
+      "name": "Media 3",
+      "level": "Platinum",
+      "url": "https://www.media3.net/",
+      "description": "Media3 is a leading managed hosting provider specializing in cloud hosting, dedicated servers, and ColdFusion hosting. They offer scalable and secure solutions tailored to businesses looking to optimize their web and application hosting.",
+      "logoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/631483af-1c69-47ca-b35f-2fced3ae3e4d/upload/content/64c166eef1d15f883263.png"
+    },
+    {
+      "name": "xByte Cloud",
+      "level": "Platinum",
+      "url": "https://www.xbytehosting.com/",
+      "description": "A cloud and IT solutions provider, xByte Cloud focuses on offering infrastructure-as-a-service (IaaS), disaster recovery, and cloud migration solutions. They specialize in helping businesses manage and scale their IT infrastructure through reliable and flexible cloud services.",
+      "logoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/631483af-1c69-47ca-b35f-2fced3ae3e4d/upload/content/34ae5c1c04ae70a4dad9.jpg"
+    },
+    {
+      "name": "Carahsoft",
+      "level": "Gold",
+      "url": "https://www.carahsoft.com/",
+      "description": "A trusted government IT solutions provider, Carahsoft delivers cutting-edge technologies to federal, state, and local government agencies. They specialize in areas like cybersecurity, cloud computing, and IT infrastructure, partnering with industry leaders to serve public sector clients.",
+      "logoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/631483af-1c69-47ca-b35f-2fced3ae3e4d/upload/content/126304bbb59835ff9b32.png"
+    },
+    {
+      "name": "Techversant Infotech",
+      "level": "Gold",
+      "url": "https://www.techversantinfotech.com/",
+      "description": "Techversant is a global IT solutions provider offering custom software development, web and mobile application development, and ColdFusion services. They focus on delivering innovative technology solutions to clients across various industries.",
+      "logoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/631483af-1c69-47ca-b35f-2fced3ae3e4d/upload/content/7cd4b59ec43e966997cd.png"
+    },
+    {
+      "name": "Foundeo",
+      "level": "Silver",
+      "url": "https://foundeo.com/",
+      "description": "Foundeo specializes in ColdFusion security solutions and training. They provide tools like Fixinator for automated ColdFusion code security reviews and are known for their expertise in web application security.",
+      "logoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/116b95bd-7601-4fe4-9fbe-880b6591fca7/upload/content/9666a2ee231cc9207363.png"
+    },
+    {
+      "name": "Hostek",
+      "level": "Silver",
+      "url": "https://hostek.com/",
+      "description": "",
+      "logoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/c1b14f73-2e42-4c3a-ad12-638dbe9adde8/upload/content/4a0cf4f0daaed3b70b85.png"
+    },
+    {
+      "name": "Ortus Solutions",
+      "level": "Silver",
+      "url": "https://www.ortussolutions.com/",
+      "description": "",
+      "logoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/116b95bd-7601-4fe4-9fbe-880b6591fca7/upload/content/21af3ed2b19361504d9d.png"
+    },
+    {
+      "name": "Vivio Tech",
+      "level": "Silver",
+      "url": "https://viviotech.net/",
+      "description": "Vivio Technologies offers managed hosting solutions, specializing in cloud hosting, dedicated servers, and ColdFusion hosting. They emphasize performance, security, and customer support to ensure reliable web hosting services.",
+      "logoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/631483af-1c69-47ca-b35f-2fced3ae3e4d/upload/content/942ab5f4d1f1b216c3a3.png"
+    },
+    {
+      "name": "WRIS Web Services",
+      "level": "Silver",
+      "url": "https://wris.com/",
+      "description": "WRIS Web Services specializes in ColdFusion application development, legacy system support, and modernization. With decades of experience, they offer tailored ColdFusion solutions alongside web design, SEO, hosting, and digital marketing services. WRIS helps businesses evolve their web presence while maintaining and optimizing mission-critical ColdFusion applications.",
+      "logoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/116b95bd-7601-4fe4-9fbe-880b6591fca7/upload/content/b3033ae213bef017f7b8.jpg"
+    },
+    {
+      "name": "Smart Cookie Solutions",
+      "level": "Media Partner",
+      "url": "https://smartcookie.solutions/",
+      "description": "Smart Cookie Solutions is a brand development agency that helps ambitious companies clarify\ntheir message, sharpen their positioning, and build brands that drive growth.\nWe work with founders, startups, and scale-ups to transform scattered brand touchpoints into a\ncohesive, high-performing identity that supports long-term business goals.\nOur approach combines strategic thinking, deep marketing expertise, psychological insight, and\nhands-on brand building.\nWe utilize these foundations to craft brand strategies that align with business goals and are\ndesigned for growth.\nHere to help you achieve your desired success.",
+      "logoUrl": "https://attendease-event-content.s3.us-west-2.amazonaws.com/events/5f8a60ba-fa2f-4945-be72-2639077e458e/upload/content/0df275e27a0333e022dd.png"
+    }
+  ]
+}
